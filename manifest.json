@@ -1,0 +1,18 @@
+{
+  "name": "Toss Buddy",
+  "short_name": "Toss Buddy",
+  "description": "The Coin Toss Luck Game! Call heads or tails and catch the falling coins in your royal bowl.",
+  "id": "/play/",
+  "start_url": "/play/",
+  "scope": "/play/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#14052e",
+  "theme_color": "#14052e",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
