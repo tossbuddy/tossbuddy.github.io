@@ -1,8 +1,16 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.tossbuddy.app",
-        "sha256_cert_fingerprints": ["18:FE:3A:89:05:15:D8:F0:A4:37:5B:41:86:A5:3C:6A:76:7A:63:7B:94:9B:05:4F:1F:37:E4:9E:1D:A5:6F:F3"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tossbuddy.app",
+      "sha256_cert_fingerprints": [
+        "18:7D:2B:97:07:18:1A:79:AC:AB:56:B6:5C:09:16:16:BB:1C:58:71:AA:4B:23:09:34:B1:50:A7:AA:07:F7:7F",
+        "24:71:09:69:CC:7D:98:77:BB:4A:2A:C8:46:B6:63:6F:DA:84:07:88:93:F5:F1:80:72:E1:FA:04:A2:D5:00:FA",
+        "18:FE:3A:89:05:15:D8:F0:A4:37:5B:41:86:A5:3C:6A:76:7A:63:7B:94:9B:05:4F:1F:37:E4:9E:1D:A5:6F:F3"
+      ]
+    }
+  }
+]
