@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tossbuddy.app",
+        "sha256_cert_fingerprints": ["18:FE:3A:89:05:15:D8:F0:A4:37:5B:41:86:A5:3C:6A:76:7A:63:7B:94:9B:05:4F:1F:37:E4:9E:1D:A5:6F:F3"]
+      }
+    }]
